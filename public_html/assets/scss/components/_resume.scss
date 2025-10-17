@@ -1,0 +1,230 @@
+// ============================================
+// Resume / CV Specific Styles
+// ============================================
+
+.header-content {
+    animation: fadeInUp 0.8s ease-out;
+    
+    .display-4 {
+        font-weight: 700;
+        color: $white;
+        margin-bottom: 0.5rem;
+        line-height: 1.1;
+    }
+
+    h3 {
+        color: rgba($white, 0.9);
+        font-weight: 500;
+        font-size: 1.5rem;
+    }
+
+    .lead {
+        color: rgba($white, 0.85);
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .btn {
+        margin-top: 1rem;
+        padding: 0.75rem 2rem;
+        font-weight: 600;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+    }
+}
+
+.profile-avatar {
+    background: rgba($white, 0.1);
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    border: 3px solid rgba($white, 0.2);
+    animation: fadeInDown 0.8s ease-out;
+}
+
+.skill-list {
+    .skill-item {
+        padding: 0.75rem 0;
+        border-bottom: 1px solid #e0e0e0;
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        p {
+            margin: 0;
+            color: $gray-700;
+
+            strong {
+                color: $primary;
+            }
+        }
+    }
+}
+
+.card {
+    transition: all 0.3s ease;
+    
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15) !important;
+    }
+
+    .card-title {
+        color: $gray-800;
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .card-body {
+        padding: 1.5rem;
+
+        .text-primary {
+            font-weight: 600;
+        }
+
+        .small {
+            color: $gray-600;
+            line-height: 1.8;
+        }
+    }
+}
+
+.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+// Animations
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// Media queries para responsive
+@include media-breakpoint-down(md) {
+    .header-content {
+        text-align: center;
+        
+        .btn {
+            margin-top: 1.5rem;
+        }
+    }
+
+    .profile-avatar {
+        width: 150px;
+        height: 150px;
+        margin-top: 2rem;
+    }
+
+    .skill-list {
+        .skill-item {
+            padding: 0.5rem 0;
+        }
+    }
+}
+
+// Navbar personalizado
+.navbar {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    .navbar-brand {
+        font-weight: 700;
+        font-size: 1.5rem;
+        color: $primary !important;
+    }
+
+    .nav-link {
+        margin-left: 1rem;
+        font-weight: 500;
+        color: $gray-700 !important;
+        transition: color 0.3s ease;
+
+        &:hover {
+            color: $primary !important;
+        }
+
+        &.active {
+            color: $primary !important;
+            border-bottom: 2px solid $primary;
+        }
+    }
+}
+
+// Section titles
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: $gray-800;
+    position: relative;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+
+    &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background: linear-gradient(90deg, $primary, transparent);
+        border-radius: 2px;
+    }
+}
+
+.xs-font {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+// Footer mejorado
+.footer {
+    background-color: #f8f9fa;
+    padding: 2rem 0;
+    margin-top: 3rem;
+
+    p {
+        color: $gray-600;
+        font-size: 0.95rem;
+    }
+
+    .social-links {
+        a {
+            color: $primary;
+            margin: 0 0.5rem;
+            transition: all 0.3s ease;
+
+            &:hover {
+                transform: scale(1.2);
+                color: darken($primary, 10%);
+            }
+        }
+    }
+}

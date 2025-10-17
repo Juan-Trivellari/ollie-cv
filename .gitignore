@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+package-lock.json
+npm-debug.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación
+dist/
+build/
+*.map
+
+# Ambiente local
+.env
+.env.local
+
+# Archivos temporales
+*.tmp
+*.temp
